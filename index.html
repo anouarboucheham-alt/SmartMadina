@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Madina</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d3b31">
+<link rel="icon" href="icon-192.png">
 <style>
 :root{--bg:#eef3ef;--card:#fff;--ink:#12302a;--line:#d3ded8;--a:#1f9d72}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1c19;--card:#172b26;--ink:#e6f1ec;--line:#2b443d;color-scheme:dark}}
@@ -106,5 +109,6 @@ document.addEventListener("click",async e=>{
 db.auth.onAuthStateChange(ev=>{if(ev==="PASSWORD_RECOVERY"){recovery=true;setTimeout(render)}});
 render();
 </script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script>
 </body>
 </html>
